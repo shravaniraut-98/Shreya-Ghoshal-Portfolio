@@ -139,7 +139,7 @@
           <span class="fan-notice">Unofficial fan project</span>
         </div>
         <p style="margin: 0.75rem 0 0; font-size: 0.8rem; color: var(--text-ivory-muted);">${notice}</p>
-        <p class="developer-credit">DEVELOPED BY SHRAVANI RAUT</p>
+        <p class="developer-credit">Developed by <a href="https://dypcoeiincubationcentre.com" target="_blank" rel="noopener noreferrer">DYPCOEI Incubation center</a> | shravani raut</p>
       </div>
     `;
   }
